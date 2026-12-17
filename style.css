@@ -567,6 +567,11 @@ a:hover { color: var(--link-hover); text-decoration: underline; text-underline-o
    content width inside the flex widget so the wrap engages. */
 .github-link-widget > a { min-width: 0; overflow-wrap: anywhere; }
 .github-link-widget .gh-ctx { color: var(--muted); }
+/* In a table cell the solo-pill anchor has a 24px min-width floor (`.cell-link-solo` below) and the
+   cell shrinks to fit, so wrapping a long key breaks it char-by-char into a crushed column. Keep the
+   key on one line here and let the table's own overflow-x:auto scroll it instead (wrapping stays on
+   for the list/paragraph case, where there is no shrink-to-fit floor). */
+.wiki-content :is(td, th) .github-link-widget > a.cell-link-solo { white-space: nowrap; overflow-wrap: normal; }
 /* Unified inline link-icon family: .link-icon-widget wraps a small brand <img class="link-icon">
    beside the link text (one size token, markup-sized). .link-icon is EXCLUDED from the info-box
    46px cap below so a callout can never blow it up -- the root fix for the cross-wiki (Authenticode)
