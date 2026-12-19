@@ -21,7 +21,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="mw-book-prev" href="Test">
 <link rel="mw-book-next" href="Panic-on-oops">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Troubleshooting","description":"Troubleshooting Installation and Network Issues with Kicksecure","url":"https://www.kicksecure.com/wiki/Troubleshooting","mainEntityOfPage":"https://www.kicksecure.com/wiki/Troubleshooting","inLanguage":"en","image":"https://www.kicksecure.com/media/cards/wiki-Troubleshooting-c3af076f.jpg","isAccessibleForFree":true,"author":{"@type":"Organization","name":"Kicksecure","@id":"https://www.kicksecure.com/#organization","url":"https://www.kicksecure.com"},"publisher":{"@type":"Organization","name":"Kicksecure","@id":"https://www.kicksecure.com/#organization","url":"https://www.kicksecure.com","logo":{"@type":"ImageObject","@id":"https://www.kicksecure.com/#logo","url":"https://www.kicksecure.com/Kicksecure-logo-rectangle.svg"}},"copyrightHolder":{"@type":"Organization","name":"ENCRYPTED SUPPORT LTD"},"copyrightYear":2012,"datePublished":"2022-12-28","dateModified":"2026-11-19"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Troubleshooting","description":"Troubleshooting Installation and Network Issues with Kicksecure","url":"https://www.kicksecure.com/wiki/Troubleshooting","mainEntityOfPage":"https://www.kicksecure.com/wiki/Troubleshooting","inLanguage":"en","image":"https://www.kicksecure.com/media/cards/wiki-Troubleshooting-c3af076f.jpg","isAccessibleForFree":true,"author":{"@type":"Organization","name":"Kicksecure","@id":"https://www.kicksecure.com/#organization","url":"https://www.kicksecure.com"},"publisher":{"@type":"Organization","name":"Kicksecure","@id":"https://www.kicksecure.com/#organization","url":"https://www.kicksecure.com","logo":{"@type":"ImageObject","@id":"https://www.kicksecure.com/#logo","url":"https://www.kicksecure.com/Kicksecure-logo-rectangle.svg"}},"copyrightHolder":{"@type":"Organization","name":"ENCRYPTED SUPPORT LTD"},"copyrightYear":2012,"datePublished":"2022-12-28","dateModified":"2026-12-19"}</script>
 <script src="../theme-init.min.js?h=e78c0503"></script>
 <link rel="preload" as="font" type="font/woff2" href="../fontawesome/webfonts/fa-solid-900.woff2?h=430a73fa" crossorigin fetchpriority="low">
 <link rel="preload" as="font" type="font/woff2" href="../fontawesome/webfonts/fa-brands-400.woff2?h=93067451" crossorigin>
@@ -42,7 +42,7 @@
 <meta name="apple-mobile-web-app-title" content="Kicksecure">
 <link rel="mw-search-index" href="../search-index.min.json?h=07f7892f">
 <link rel="mw-page-previews" href="../page-previews.min.json?h=66b13199">
-<link rel="mw-fulltext-manifest" href="../search/fulltext-manifest.min.json?h=b1c5ce0a">
+<link rel="mw-fulltext-manifest" href="../search/fulltext-manifest.min.json?h=586a31e3">
 <link rel="preload" as="image" fetchpriority="high" href="../media/thumb/Flyin-donate-promo.jpg-600.avif?h=aa8079fb" imagesrcset="../media/thumb/Flyin-donate-promo.jpg-300.avif?h=aa8079fb 300w, ../media/thumb/Flyin-donate-promo.jpg-600.avif?h=aa8079fb 600w, ../media/thumb/Flyin-donate-promo.jpg-900.avif?h=aa8079fb 900w" imagesizes="300px">
 </head>
 <body class="site-kicksecure">
@@ -454,8 +454,8 @@ log can be dumped to file. For example, the following command would
 write the log to file <code>~/systemd-log</code>.</p>
 <p><span class="code-select code-highlighted" data-code="sudo journalctl -b &gt; ~/systemd-log">sudo<span class="w"> </span>journalctl<span class="w"> </span>-b<span class="w"> </span>&gt;<span class="w"> </span>~/systemd-log</span></p>
 <p>Use any available editor to read the log file, such as
-<code>mousepad</code>.</p>
-<p><span class="code-select code-highlighted" data-code="mousepad ~/systemd-log">mousepad<span class="w"> </span>~/systemd-log</span></p>
+<code>featherpad</code>.</p>
+<p><span class="code-select code-highlighted" data-code="featherpad ~/systemd-log">featherpad<span class="w"> </span>~/systemd-log</span></p>
 <h3 class="hvis2" id="Watch_Systemd_Journal_Log_of_Current_Boot">Watch Systemd Journal
 Log of Current Boot<span class="heading-actions"><span class="mw-editsection"><a href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/blob/master/Troubleshooting.mw#L355" target="_blank" rel="noopener noreferrer nofollow" aria-label="Edit the Watch Systemd Journal Log of Current Boot section on the wiki source" title="Edit the Watch Systemd Journal Log of Current Boot section"><i class="fa-solid fa-pencil" aria-hidden="true"></i></a></span><span class="share-tooltip" data-anchor="Watch_Systemd_Journal_Log_of_Current_Boot" data-sh-direct="https://www.kicksecure.com/wiki/Troubleshooting#Watch_Systemd_Journal_Log_of_Current_Boot" data-sh-u="https%3A%2F%2Fwww.kicksecure.com%2Fwiki%2FTroubleshooting%23Watch_Systemd_Journal_Log_of_Current_Boot" data-sh-t="Watch%20Systemd%20Journal%0ALog%20of%20Current%20Boot" data-sh-aria="Watch Systemd Journal Log of Current Boot" data-sh-wiki="[[Troubleshooting#Watch_Systemd_Journal_Log_of_Current_Boot|Watch Systemd Journal
 Log of Current Boot]]" data-sh-md="[Watch Systemd Journal
@@ -478,8 +478,8 @@ log can be dumped to file. For example, the following command would
 write the log to file <code>~/systemd-log-previous</code>.</p>
 <p><span class="code-select code-highlighted" data-code="sudo journalctl -b -1 &gt; ~/systemd-log-previous">sudo<span class="w"> </span>journalctl<span class="w"> </span>-b<span class="w"> </span>-1<span class="w"> </span>&gt;<span class="w"> </span>~/systemd-log-previous</span></p>
 <p>Use any available editor to read the log file, such as
-<code>mousepad</code>.</p>
-<p><span class="code-select code-highlighted" data-code="mousepad ~/systemd-log-previous">mousepad<span class="w"> </span>~/systemd-log-previous</span></p>
+<code>featherpad</code>.</p>
+<p><span class="code-select code-highlighted" data-code="featherpad ~/systemd-log-previous">featherpad<span class="w"> </span>~/systemd-log-previous</span></p>
 <h3 class="hvis2" id="View_List_of_Systemd_Journal_Logs">View List of Systemd Journal
 Logs<span class="heading-actions"><span class="mw-editsection"><a href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/blob/master/Troubleshooting.mw#L384" target="_blank" rel="noopener noreferrer nofollow" aria-label="Edit the View List of Systemd Journal Logs section on the wiki source" title="Edit the View List of Systemd Journal Logs section"><i class="fa-solid fa-pencil" aria-hidden="true"></i></a></span><span class="share-tooltip" data-anchor="View_List_of_Systemd_Journal_Logs" data-sh-direct="https://www.kicksecure.com/wiki/Troubleshooting#View_List_of_Systemd_Journal_Logs" data-sh-u="https%3A%2F%2Fwww.kicksecure.com%2Fwiki%2FTroubleshooting%23View_List_of_Systemd_Journal_Logs" data-sh-t="View%20List%20of%20Systemd%20Journal%0ALogs" data-sh-aria="View List of Systemd Journal Logs" data-sh-wiki="[[Troubleshooting#View_List_of_Systemd_Journal_Logs|View List of Systemd Journal
 Logs]]" data-sh-md="[View List of Systemd Journal
@@ -1239,7 +1239,7 @@ panic-on-oops</span></span></span></p>
 </div>
 </div>
 </section>
-<div class="page-meta"><div class="catlinks"><span class="catlinks-label">Categories:</span> <a aria-label="Documentation: Category:Documentation" href="./Category:Documentation">Documentation</a></div><div class="page-lastmod">Last updated: <time datetime="2026-11-19">2026-11-19</time></div>
+<div class="page-meta"><div class="catlinks"><span class="catlinks-label">Categories:</span> <a aria-label="Documentation: Category:Documentation" href="./Category:Documentation">Documentation</a></div><div class="page-lastmod">Last updated: <time datetime="2026-12-19">2026-12-19</time></div>
 </div>
 </div><aside class="related-rail" aria-label="Related pages"><nav class="related-card" aria-label="Troubleshooting"><p class="related-card-title">Troubleshooting <span class="related-card-count">9 pages</span></p><ul><li><a aria-label="General Troubleshooting: Troubleshooting section General Troubleshooting" href="Troubleshooting#General_Troubleshooting">General Troubleshooting</a></li><li><a href="Troubleshooting#Connectivity_Troubleshooting">Connectivity Troubleshooting</a></li><li><a href="VirtualBox/Troubleshooting">VirtualBox
 Troubleshooting</a></li><li><a href="Recovery">Recovery</a></li><li><a href="Grub">GRUB</a></li><li><a href="Dracut">dracut</a></li><li><a href="Broken_Boot">Broken Boot</a></li><li><a href="Factory_Reset">Factory Reset</a></li><li><a href="Download_Issues">Download Issues</a></li></ul></nav><nav class="related-card" aria-label="Related pages"><p class="related-card-title">Related pages <span class="related-card-count">3 pages</span></p><ul><li><a href="#ISO">ISO</a></li><li><a href="#Connectivity_Troubleshooting">Connectivity</a></li><li><a aria-label="General Troubleshooting: General Troubleshooting" href="#General_Troubleshooting">General

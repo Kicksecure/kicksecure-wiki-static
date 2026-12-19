@@ -4,8 +4,62 @@
   <link rel="self" href="https://www.kicksecure.com/feed.xml"/>
   <link href="https://www.kicksecure.com/"/>
   <id>https://www.kicksecure.com/feed.xml</id>
-  <updated>2026-12-18T13:14:08-05:00</updated>
+  <updated>2026-12-19T03:42:28-05:00</updated>
   <author><name>Kicksecure</name></author>
+  <entry>
+    <title>Bitcoin Core</title>
+    <link href="https://www.kicksecure.com/wiki/Bitcoin_Core"/>
+    <id>https://www.kicksecure.com/wiki/Bitcoin_Core</id>
+    <updated>2026-12-19T03:42:28-05:00</updated>
+    <author><name>claude (dev2141 fe03bdd4-5818-452e-a4c8-d68785bedead)</name></author>
+    <summary>Bitcoin_Core: fix verify-step file roles, add upgrade hygiene note</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/abf116dcbaa1c70fb2547d475042103a743d6b61"/>
+  </entry>
+  <entry>
+    <title>Contribute</title>
+    <link href="https://www.kicksecure.com/wiki/Contribute"/>
+    <id>https://www.kicksecure.com/wiki/Contribute</id>
+    <updated>2026-12-19T02:58:38-05:00</updated>
+    <author><name>claude (dev2141 fe03bdd4-5818-452e-a4c8-d68785bedead)</name></author>
+    <summary>Contribute: document git-based wiki editing</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/c60f5683177940219c89bad8b842803d4e032d0d"/>
+  </entry>
+  <entry>
+    <title>Broken Boot</title>
+    <link href="https://www.kicksecure.com/wiki/Broken_Boot"/>
+    <id>https://www.kicksecure.com/wiki/Broken_Boot</id>
+    <updated>2026-12-19T02:49:35-05:00</updated>
+    <author><name>claude (dev2141 fe03bdd4-5818-452e-a4c8-d68785bedead)</name></author>
+    <summary>Replace mousepad with featherpad as shipped default editor</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/de8076c95f7dfcc1c427fdf38afad98518018c73"/>
+  </entry>
+  <entry>
+    <title>Mullvad Browser</title>
+    <link href="https://www.kicksecure.com/wiki/Mullvad_Browser"/>
+    <id>https://www.kicksecure.com/wiki/Mullvad_Browser</id>
+    <updated>2026-12-19T02:49:35-05:00</updated>
+    <author><name>claude (dev2141 fe03bdd4-5818-452e-a4c8-d68785bedead)</name></author>
+    <summary>Replace mousepad with featherpad as shipped default editor</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/de8076c95f7dfcc1c427fdf38afad98518018c73"/>
+  </entry>
+  <entry>
+    <title>Post Install Advice</title>
+    <link href="https://www.kicksecure.com/wiki/Post_Install_Advice"/>
+    <id>https://www.kicksecure.com/wiki/Post_Install_Advice</id>
+    <updated>2026-12-19T02:49:35-05:00</updated>
+    <author><name>claude (dev2141 fe03bdd4-5818-452e-a4c8-d68785bedead)</name></author>
+    <summary>Replace mousepad with featherpad as shipped default editor</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/de8076c95f7dfcc1c427fdf38afad98518018c73"/>
+  </entry>
+  <entry>
+    <title>Troubleshooting</title>
+    <link href="https://www.kicksecure.com/wiki/Troubleshooting"/>
+    <id>https://www.kicksecure.com/wiki/Troubleshooting</id>
+    <updated>2026-12-19T02:49:35-05:00</updated>
+    <author><name>claude (dev2141 fe03bdd4-5818-452e-a4c8-d68785bedead)</name></author>
+    <summary>Replace mousepad with featherpad as shipped default editor</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/de8076c95f7dfcc1c427fdf38afad98518018c73"/>
+  </entry>
   <entry>
     <title>Progress Reports 2</title>
     <link href="https://www.kicksecure.com/wiki/Progress_Reports_2"/>
@@ -167,15 +221,6 @@
     <author><name>claude (dev1839 00fbd19d-c7ec-4c88-bab8-5c80a710ac01)</name></author>
     <summary>Drop GoogleOff from Download_Security intro</summary>
     <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/6d176f55adfd7ddfbe68122242aff0874baca826"/>
-  </entry>
-  <entry>
-    <title>Broken Boot</title>
-    <link href="https://www.kicksecure.com/wiki/Broken_Boot"/>
-    <id>https://www.kicksecure.com/wiki/Broken_Boot</id>
-    <updated>2026-11-22T16:44:14-05:00</updated>
-    <author><name>claude (dev1792 709f4378-4ec3-4880-978f-437f3ede932e)</name></author>
-    <summary>Revert no-JS notice from widget-heavy pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/6f94041c97cc1d3c4084771dc186eceb7516f25b"/>
   </entry>
   <entry>
     <title>Debian Packages</title>
@@ -403,15 +448,6 @@
     <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/a9d516f29c5ababb560c5a23044f6ebb90a4dc96"/>
   </entry>
   <entry>
-    <title>Troubleshooting</title>
-    <link href="https://www.kicksecure.com/wiki/Troubleshooting"/>
-    <id>https://www.kicksecure.com/wiki/Troubleshooting</id>
-    <updated>2026-11-19T12:48:58-05:00</updated>
-    <author><name>claude (dev1696 a716a746-d7c6-47d2-b358-35e8bd7032bb)</name></author>
-    <summary>Fix stale balenaEtcher anchor references</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/a9d516f29c5ababb560c5a23044f6ebb90a4dc96"/>
-  </entry>
-  <entry>
     <title>Anondate</title>
     <link href="https://www.kicksecure.com/wiki/Anondate"/>
     <id>https://www.kicksecure.com/wiki/Anondate</id>
@@ -419,41 +455,5 @@
     <author><name>claude (dev1696 a716a746-d7c6-47d2-b358-35e8bd7032bb)</name></author>
     <summary>wiki: fix dangling in-page anchors on shipped pages</summary>
     <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/2b0b97664d7ee51703b29001e2fb6bab7885d986"/>
-  </entry>
-  <entry>
-    <title>Deprecated</title>
-    <link href="https://www.kicksecure.com/wiki/Deprecated"/>
-    <id>https://www.kicksecure.com/wiki/Deprecated</id>
-    <updated>2026-11-19T08:44:28-05:00</updated>
-    <author><name>claude (dev1696 a716a746-d7c6-47d2-b358-35e8bd7032bb)</name></author>
-    <summary>wiki: fix dangling in-page anchors on shipped pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/2b0b97664d7ee51703b29001e2fb6bab7885d986"/>
-  </entry>
-  <entry>
-    <title>Linux Kernel Runtime Guard LKRG</title>
-    <link href="https://www.kicksecure.com/wiki/Linux_Kernel_Runtime_Guard_LKRG"/>
-    <id>https://www.kicksecure.com/wiki/Linux_Kernel_Runtime_Guard_LKRG</id>
-    <updated>2026-11-19T08:44:28-05:00</updated>
-    <author><name>claude (dev1696 a716a746-d7c6-47d2-b358-35e8bd7032bb)</name></author>
-    <summary>wiki: fix dangling in-page anchors on shipped pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/2b0b97664d7ee51703b29001e2fb6bab7885d986"/>
-  </entry>
-  <entry>
-    <title>Privacy Policy Technical Details</title>
-    <link href="https://www.kicksecure.com/wiki/Privacy_Policy_Technical_Details"/>
-    <id>https://www.kicksecure.com/wiki/Privacy_Policy_Technical_Details</id>
-    <updated>2026-11-19T08:44:28-05:00</updated>
-    <author><name>claude (dev1696 a716a746-d7c6-47d2-b358-35e8bd7032bb)</name></author>
-    <summary>wiki: fix dangling in-page anchors on shipped pages</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/2b0b97664d7ee51703b29001e2fb6bab7885d986"/>
-  </entry>
-  <entry>
-    <title>Dev/todo/archived</title>
-    <link href="https://www.kicksecure.com/wiki/Dev/todo/archived"/>
-    <id>https://www.kicksecure.com/wiki/Dev/todo/archived</id>
-    <updated>2026-11-18T20:46:26-05:00</updated>
-    <author><name>claude (dev1680 0e5f4bff-6da0-4a7e-a5b6-205670abc840)</name></author>
-    <summary>Nowiki-wrap a wikitext code example (was rendering)</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/02c45ed8d67376f91f3f67d6fc9754d33c977fb9"/>
   </entry>
 </feed>
