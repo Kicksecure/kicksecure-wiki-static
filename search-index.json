@@ -574,12 +574,12 @@
     "u": "wiki/Dev/Build_Documentation/derivative-update"
   },
   {
-    "d": "The build process for any of the packages by Kicksecure developers is very similar. This wiki page explains how to build the package generic-package . By",
+    "d": "The build process for any of the packages by Kicksecure developers is very similar. This wiki page explains how to build the package generic-package. By",
     "t": "Dev/Build Documentation/generic-package",
     "u": "wiki/Dev/Build_Documentation/generic-package"
   },
   {
-    "d": "The build process for any of the packages by Kicksecure developers is very similar. This wiki page explains how to build the package generic-package . By",
+    "d": "The build process for any of the packages by Kicksecure developers is very similar. This wiki page explains how to build the package generic-package. By",
     "t": "Dev/Build Documentation/generic-package/easy",
     "u": "wiki/Dev/Build_Documentation/generic-package/easy"
   },
@@ -589,7 +589,7 @@
     "u": "wiki/Dev/Build_Documentation/images"
   },
   {
-    "d": "The build process for any of the packages by Kicksecure developers is very similar. This wiki page explains how to build the package monero-gui . By replacing",
+    "d": "The build process for any of the packages by Kicksecure developers is very similar. This wiki page explains how to build the package monero-gui. By replacing",
     "t": "Dev/Build Documentation/monero-gui",
     "u": "wiki/Dev/Build_Documentation/monero-gui"
   },
@@ -599,12 +599,12 @@
     "u": "wiki/Dev/Build_Documentation/monero-gui/easy"
   },
   {
-    "d": "The build process for any of the packages by Kicksecure developers is very similar. This wiki page explains how to build the package security-misc . By",
+    "d": "The build process for any of the packages by Kicksecure developers is very similar. This wiki page explains how to build the package security-misc. By",
     "t": "Dev/Build Documentation/security-misc",
     "u": "wiki/Dev/Build_Documentation/security-misc"
   },
   {
-    "d": "The build process for any of the packages by Kicksecure developers is very similar. This wiki page explains how to build the package security-misc . By",
+    "d": "The build process for any of the packages by Kicksecure developers is very similar. This wiki page explains how to build the package security-misc. By",
     "t": "Dev/Build Documentation/security-misc/easy",
     "u": "wiki/Dev/Build_Documentation/security-misc/easy"
   },
@@ -1923,6 +1923,11 @@
     "n": 1,
     "t": "File:Data collection summary.jpg",
     "u": "wiki/File:Data_collection_summary.jpg"
+  },
+  {
+    "n": 1,
+    "t": "File:Debian-OpenLogo.svg",
+    "u": "wiki/File:Debian-OpenLogo.svg"
   },
   {
     "n": 1,
@@ -4948,7 +4953,7 @@
     "u": "wiki/KVM"
   },
   {
-    "d": "Kicksecure KVM maintainer availability is mostly limited to the User Help Forum . However, even there, user support activity is very low to non-existent. [ 1 ]",
+    "d": "Kicksecure KVM maintainer availability is mostly limited to the User Help Forum. However, even there, user support activity is very low to non-existent. [1]",
     "t": "KVM/Support",
     "u": "wiki/KVM/Support"
   },
@@ -5032,7 +5037,7 @@
     "u": "wiki/Linux_Kernel_Runtime_Guard_LKRG/Build_Debian_Package_from_Source_Code"
   },
   {
-    "d": "Here are easier instructions on how to build the LKRG Debian Package from source code without verifying software signatures . Instructions with better security",
+    "d": "Here are easier instructions on how to build the LKRG Debian Package from source code without verifying software signatures. Instructions with better security",
     "img": "media/thumb/P_lkrg2.png-128.avif?h=c12a675c",
     "t": "Linux Kernel Runtime Guard LKRG/Build Debian Package from Source Code/Easy",
     "u": "wiki/Linux_Kernel_Runtime_Guard_LKRG/Build_Debian_Package_from_Source_Code/Easy"

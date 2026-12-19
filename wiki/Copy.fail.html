@@ -23,10 +23,10 @@
 <link rel="mw-book-next" href="Advanced_Documentation">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"copy.fail security vulnerability (CVE-2026-31431)","description":"User-friendly overview, mitigation notes, and reference links for the copy.fail Linux kernel vulnerability, CVE-2026-31431.","url":"https://www.kicksecure.com/wiki/Copy.fail","mainEntityOfPage":"https://www.kicksecure.com/wiki/Copy.fail","inLanguage":"en","image":"https://www.kicksecure.com/media/cards/wiki-Copy.fail-5e7626e8.jpg","isAccessibleForFree":true,"author":{"@type":"Organization","name":"Kicksecure","@id":"https://www.kicksecure.com/#organization","url":"https://www.kicksecure.com"},"publisher":{"@type":"Organization","name":"Kicksecure","@id":"https://www.kicksecure.com/#organization","url":"https://www.kicksecure.com","logo":{"@type":"ImageObject","@id":"https://www.kicksecure.com/#logo","url":"https://www.kicksecure.com/Kicksecure-logo-rectangle.svg"}},"copyrightHolder":{"@type":"Organization","name":"ENCRYPTED SUPPORT LTD"},"copyrightYear":2012,"datePublished":"2026-04-30","dateModified":"2026-11-16"}</script>
 <script src="../theme-init.min.js?h=e78c0503"></script>
-<link rel="preload" as="font" type="font/woff2" href="../fontawesome/webfonts/fa-solid-900.woff2?h=86498a11" crossorigin fetchpriority="low">
+<link rel="preload" as="font" type="font/woff2" href="../fontawesome/webfonts/fa-solid-900.woff2?h=430a73fa" crossorigin fetchpriority="low">
 <link rel="preload" as="font" type="font/woff2" href="../fontawesome/webfonts/fa-brands-400.woff2?h=93067451" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="../fontawesome/webfonts/fa-regular-400.woff2?h=45a04312" crossorigin>
-<link rel="stylesheet" href="../style.min.css?h=b7fe6fc5">
+<link rel="preload" as="font" type="font/woff2" href="../fontawesome/webfonts/fa-regular-400.woff2?h=94e4b820" crossorigin>
+<link rel="stylesheet" href="../style.min.css?h=cb8a074d">
 <link rel="search" type="application/opensearchdescription+xml" href="../opensearch.xml" title="Kicksecure">
 <link rel="alternate" type="application/atom+xml" href="../feed.xml" title="Kicksecure -- recent changes">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg" sizes="any">
@@ -40,9 +40,9 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16181b" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-title" content="Kicksecure">
-<link rel="mw-search-index" href="../search-index.min.json?h=bea30e5a">
+<link rel="mw-search-index" href="../search-index.min.json?h=07f7892f">
 <link rel="mw-page-previews" href="../page-previews.min.json?h=66b13199">
-<link rel="mw-fulltext-manifest" href="../search/fulltext-manifest.min.json?h=7838fb88">
+<link rel="mw-fulltext-manifest" href="../search/fulltext-manifest.min.json?h=b1c5ce0a">
 </head>
 <body class="site-kicksecure">
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -212,25 +212,25 @@ Designer</a><sup class="ext-link-to-archive has-sibling" title="Link to archived
 <p><a aria-label="Kicksecure: About" href="About">Kicksecure</a> has been working
 towards making SUID unreachable for non-root user accounts by
 implementing <a href="SUID_Disabler_and_Permission_Hardener">SUID Disabler and Permission Hardener</a>, which is
-part of <span class="github-link-widget"><img class="link-icon" src="../github-mark.svg" width="14" height="16" alt="GitHub Logo" loading="lazy" decoding="async" /><a aria-label="Kicksecure/security-misc: github.com Kicksecure security-misc" href="https://github.com/Kicksecure/security-misc">Kicksecure/security-misc</a></span>.
+part of <span class="github-link-widget"><i class="fa-brands fa-github gh-icon" aria-hidden="true"></i><a href="https://github.com/Kicksecure/security-misc" title="Kicksecure/security-misc on GitHub"><span class="gh-ctx">Kicksecure/</span><strong class="gh-key">security-misc</strong></a></span>.
 However, Kicksecure has not been able to disable all SUID for non-root
 users yet due to the massive development effort required and converting
 SUID binaries to Linux capabilities not being a high priority for the
 wider security community. (<a href="Dev/About_Computer_Insecurity#Scattered_Attention">Scattered Attention</a>)</p>
-<p>Configuration folder <span class="github-link-widget"><img class="link-icon" src="../github-mark.svg" width="14" height="16" alt="GitHub Logo" loading="lazy" decoding="async" /><a aria-label="Kicksecure/security-misc: github.com Kicksecure security-misc tree master usr lib permission-hardener.d" href="https://github.com/Kicksecure/security-misc/tree/master/usr/lib/permission-hardener.d">Kicksecure/security-misc</a></span>
+<p>Configuration folder <span class="github-link-widget"><i class="fa-solid fa-folder gh-icon" aria-hidden="true"></i><a href="https://github.com/Kicksecure/security-misc/tree/master/usr/lib/permission-hardener.d" title="Kicksecure/security-misc at master: usr/lib/permission-hardener.d/"><span class="gh-ctx">Kicksecure/security-misc/usr/lib/</span><strong class="gh-key">permission-hardener.d/</strong></a></span>
 contains documented whitelists of SUID binaries such as:</p>
 <ul>
 <li><code>fusermount</code>: disabling would break AppImages / Docker
 <ul>
-<li><span class="github-link-widget"><img class="link-icon" src="../github-mark.svg" width="14" height="16" alt="GitHub Logo" loading="lazy" decoding="async" /><a aria-label="Kicksecure/security-misc: github.com Kicksecure security-misc blob master usr lib permission-hardener.d 25 default whitelist fuse.conf#security-misc-shared" href="https://github.com/Kicksecure/security-misc/blob/master/usr/lib/permission-hardener.d/25_default_whitelist_fuse.conf%23security-misc-shared">Kicksecure/security-misc</a></span></li>
+<li><i class="fa-brands fa-github" aria-hidden="true"></i> <a href="https://github.com/Kicksecure/security-misc/blob/master/usr/lib/permission-hardener.d/25_default_whitelist_fuse.conf%23security-misc-shared">https://github.com/Kicksecure/security-misc/blob/master/usr/lib/permission-hardener.d/25_default_whitelist_fuse.conf%23security-misc-shared</a><sup class="ext-link-to-archive has-sibling" title="Link to archived version of github.com/Kicksecure/security-misc/blob/master/usr/lib/permission-hardener.d/25_default_whitelist_fuse.conf%23security-misc-shared on web.archive.org"><a rel="noreferrer noopener" target="_blank" href="https://web.archive.org/web/https://github.com/Kicksecure/security-misc/blob/master/usr/lib/permission-hardener.d/25_default_whitelist_fuse.conf%23security-misc-shared" aria-label="Archived version of github.com/Kicksecure/security-misc/blob/master/usr/lib/permission-hardener.d/25_default_whitelist_fuse.conf%23security-misc-shared on web.archive.org"><img src="../ia-archive-logo.webp" width="14" height="16" alt="" class="ia-archive-icon" loading="lazy" decoding="async" aria-hidden="true" /></a></sup></li>
 </ul></li>
 <li><code>pam-tmpdir-helper</code>: disabling would break <a href="Dev/Strong_Linux_User_Account_Isolation#libpam-tmpdir">libpam-tmpdir</a>, which is a security feature.
 <ul>
-<li><span class="github-link-widget"><img class="link-icon" src="../github-mark.svg" width="14" height="16" alt="GitHub Logo" loading="lazy" decoding="async" /><a aria-label="Kicksecure/security-misc: github.com Kicksecure security-misc blob master usr lib permission-hardener.d 25 default whitelist pam.conf#security-misc-shared" href="https://github.com/Kicksecure/security-misc/blob/master/usr/lib/permission-hardener.d/25_default_whitelist_pam.conf%23security-misc-shared">Kicksecure/security-misc</a></span></li>
+<li><i class="fa-brands fa-github" aria-hidden="true"></i> <a href="https://github.com/Kicksecure/security-misc/blob/master/usr/lib/permission-hardener.d/25_default_whitelist_pam.conf%23security-misc-shared">https://github.com/Kicksecure/security-misc/blob/master/usr/lib/permission-hardener.d/25_default_whitelist_pam.conf%23security-misc-shared</a><sup class="ext-link-to-archive has-sibling" title="Link to archived version of github.com/Kicksecure/security-misc/blob/master/usr/lib/permission-hardener.d/25_default_whitelist_pam.conf%23security-misc-shared on web.archive.org"><a rel="noreferrer noopener" target="_blank" href="https://web.archive.org/web/https://github.com/Kicksecure/security-misc/blob/master/usr/lib/permission-hardener.d/25_default_whitelist_pam.conf%23security-misc-shared" aria-label="Archived version of github.com/Kicksecure/security-misc/blob/master/usr/lib/permission-hardener.d/25_default_whitelist_pam.conf%23security-misc-shared on web.archive.org"><img src="../ia-archive-logo.webp" width="14" height="16" alt="" class="ia-archive-icon" loading="lazy" decoding="async" aria-hidden="true" /></a></sup></li>
 </ul></li>
 <li>Qubes specific: <code>qfile-unpacker</code>
 <ul>
-<li><span class="github-link-widget"><img class="link-icon" src="../github-mark.svg" width="14" height="16" alt="GitHub Logo" loading="lazy" decoding="async" /><a aria-label="Kicksecure/security-misc: github.com Kicksecure security-misc blob master usr lib permission-hardener.d 25 default whitelist qubes.conf#security-misc-shared" href="https://github.com/Kicksecure/security-misc/blob/master/usr/lib/permission-hardener.d/25_default_whitelist_qubes.conf%23security-misc-shared">Kicksecure/security-misc</a></span></li>
+<li><i class="fa-brands fa-github" aria-hidden="true"></i> <a href="https://github.com/Kicksecure/security-misc/blob/master/usr/lib/permission-hardener.d/25_default_whitelist_qubes.conf%23security-misc-shared">https://github.com/Kicksecure/security-misc/blob/master/usr/lib/permission-hardener.d/25_default_whitelist_qubes.conf%23security-misc-shared</a><sup class="ext-link-to-archive has-sibling" title="Link to archived version of github.com/Kicksecure/security-misc/blob/master/usr/lib/permission-hardener.d/25_default_whitelist_qubes.conf%23security-misc-shared on web.archive.org"><a rel="noreferrer noopener" target="_blank" href="https://web.archive.org/web/https://github.com/Kicksecure/security-misc/blob/master/usr/lib/permission-hardener.d/25_default_whitelist_qubes.conf%23security-misc-shared" aria-label="Archived version of github.com/Kicksecure/security-misc/blob/master/usr/lib/permission-hardener.d/25_default_whitelist_qubes.conf%23security-misc-shared on web.archive.org"><img src="../ia-archive-logo.webp" width="14" height="16" alt="" class="ia-archive-icon" loading="lazy" decoding="async" aria-hidden="true" /></a></sup></li>
 </ul></li>
 </ul>
 <p>To see a list of SUIDs reachable for account <code>user</code>, refer

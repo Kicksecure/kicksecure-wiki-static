@@ -4,8 +4,17 @@
   <link rel="self" href="https://www.kicksecure.com/feed.xml"/>
   <link href="https://www.kicksecure.com/"/>
   <id>https://www.kicksecure.com/feed.xml</id>
-  <updated>2026-12-04T16:40:43-05:00</updated>
+  <updated>2026-12-18T13:14:08-05:00</updated>
   <author><name>Kicksecure</name></author>
+  <entry>
+    <title>Progress Reports 2</title>
+    <link href="https://www.kicksecure.com/wiki/Progress_Reports_2"/>
+    <id>https://www.kicksecure.com/wiki/Progress_Reports_2</id>
+    <updated>2026-12-18T13:14:08-05:00</updated>
+    <author><name>claude (dev2125 4bbaf6a7-32ac-49ce-af18-43a02619be90)</name></author>
+    <summary>Restore nurmagoz anchor dropped on upstream import</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/de029b15bc6166c9645ad6f1307c9cc67e2e1df4"/>
+  </entry>
   <entry>
     <title>Third Party Images</title>
     <link href="https://www.kicksecure.com/wiki/Third_Party_Images"/>
@@ -122,15 +131,6 @@
     <author><name>claude (dev1938 6ea2076c-8c7d-4ff1-b3d0-5fd4db884401)</name></author>
     <summary>Privleap: document expected-disallowed-users workflow</summary>
     <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/fedc05bf38ec08d50b53d54bdc6a3794d4cf9267"/>
-  </entry>
-  <entry>
-    <title>Progress Reports 2</title>
-    <link href="https://www.kicksecure.com/wiki/Progress_Reports_2"/>
-    <id>https://www.kicksecure.com/wiki/Progress_Reports_2</id>
-    <updated>2026-11-29T11:37:18-05:00</updated>
-    <author><name>Aaron Rainbolt</name></author>
-    <summary>Progress report update</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/3675f81987d300170dbc8d6579b22965bfd13502"/>
   </entry>
   <entry>
     <title>Dev/remount-secure</title>
