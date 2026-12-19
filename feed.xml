@@ -4,16 +4,25 @@
   <link rel="self" href="https://www.kicksecure.com/feed.xml"/>
   <link href="https://www.kicksecure.com/"/>
   <id>https://www.kicksecure.com/feed.xml</id>
-  <updated>2026-12-19T03:42:28-05:00</updated>
+  <updated>2026-12-19T05:56:50-05:00</updated>
   <author><name>Kicksecure</name></author>
   <entry>
     <title>Bitcoin Core</title>
     <link href="https://www.kicksecure.com/wiki/Bitcoin_Core"/>
     <id>https://www.kicksecure.com/wiki/Bitcoin_Core</id>
-    <updated>2026-12-19T03:42:28-05:00</updated>
+    <updated>2026-12-19T05:56:50-05:00</updated>
     <author><name>claude (dev2141 fe03bdd4-5818-452e-a4c8-d68785bedead)</name></author>
-    <summary>Bitcoin_Core: fix verify-step file roles, add upgrade hygiene note</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/abf116dcbaa1c70fb2547d475042103a743d6b61"/>
+    <summary>Bitcoin_Core: watch-only wallet reload + prune caveat</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/73010a70e327e70a6781e60f5c8c471223dbbca0"/>
+  </entry>
+  <entry>
+    <title>Privleap</title>
+    <link href="https://www.kicksecure.com/wiki/Privleap"/>
+    <id>https://www.kicksecure.com/wiki/Privleap</id>
+    <updated>2026-12-19T04:28:51-05:00</updated>
+    <author><name>claude (dev2141 fe03bdd4-5818-452e-a4c8-d68785bedead)</name></author>
+    <summary>Privleap: unescape &lt;UID&gt; placeholder in code spans</summary>
+    <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/b121d09cda423f41772e917809509ce6256408d8"/>
   </entry>
   <entry>
     <title>Contribute</title>
@@ -176,15 +185,6 @@
     <author><name>claude (dev1976 187b8976-0e0b-490e-afca-ee4f2b56da77)</name></author>
     <summary>Remove dead Nitter references from wiki content</summary>
     <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/7eecfe9c4811bab84d509ad4997697ad1d0cc3c4"/>
-  </entry>
-  <entry>
-    <title>Privleap</title>
-    <link href="https://www.kicksecure.com/wiki/Privleap"/>
-    <id>https://www.kicksecure.com/wiki/Privleap</id>
-    <updated>2026-12-01T15:26:53-05:00</updated>
-    <author><name>claude (dev1938 6ea2076c-8c7d-4ff1-b3d0-5fd4db884401)</name></author>
-    <summary>Privleap: document expected-disallowed-users workflow</summary>
-    <link rel="via" href="https://github.com/org-ai-assisted/kicksecure-wiki-backup/commit/fedc05bf38ec08d50b53d54bdc6a3794d4cf9267"/>
   </entry>
   <entry>
     <title>Dev/remount-secure</title>
